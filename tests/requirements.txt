@@ -1,0 +1,10 @@
+# Test dependencies for end-to-end testing
+pytest>=7.0.0
+pytest-timeout>=2.1.0
+requests>=2.25.0
+docker>=6.0.0
+selenium>=4.0.0
+psycopg2-binary>=2.9.0
+redis>=4.0.0
+websocket-client>=1.0.0
+pyyaml>=6.0
