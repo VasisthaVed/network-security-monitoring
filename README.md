@@ -1,3 +1,5 @@
+> **Archived (2026-12-18).** Early prototype imported as-is; never security-reviewed and not safe to deploy unchanged (its own audit noted placeholder auth and unresolved findings). Kept read-only for reference. Current work: [mcpflight](https://github.com/VasisthaVed/mcpflight) and [siftsec](https://github.com/VasisthaVed/siftsec).
+
 # Network Security Monitoring and Threat Detection System
 
 An open-source Network Security Monitoring (NSM) and Threat Detection System that monitors network traffic, detects anomalies, identifies potential threats, and provides real-time alerts through an intuitive dashboard.
