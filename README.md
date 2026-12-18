@@ -36,7 +36,7 @@ An open-source Network Security Monitoring (NSM) and Threat Detection System tha
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/network-security-monitoring.git
+   git clone https://github.com/VasisthaVed/network-security-monitoring.git
    cd network-security-monitoring
    ```
 
@@ -129,47 +129,16 @@ Contributions are welcome! Please read our [Contributing Guidelines](CONTRIBUTIN
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## Getting Started
-
-### Prerequisites
-
-- Docker and Docker Compose
-- Python 3.9+
-- Node.js 16+
-
-### Installation
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yourusername/network-security-monitor.git
-   cd network-security-monitor
-   ```
-
-2. Start the services:
-   ```bash
-   docker-compose up -d
-   ```
-
-3. Access the dashboard at `http://localhost:3000`
-
-## Project Structure
+## 📁 Project Structure
 
 ```
-network-security-monitor/
-├── backend/           # Backend services
-├── frontend/          # React frontend
-├── simulator/         # Threat simulation tools
-├── data/              # Data storage
-├── config/            # Configuration files
-├── scripts/           # Utility scripts
+network-security-monitoring/
+├── backend/           # FastAPI backend (app/, alembic/, scripts/, tests/)
+├── frontend/          # React frontend (src/, public/, scripts/)
+├── scripts/           # Configuration validation scripts
 ├── tests/             # Test suites
-└── docs/              # Documentation
+├── docker-compose.yml
+├── docker-compose.dev.yml
+├── docker-compose.prod.yml
+└── CONFIGURATION.md   # Configuration guide
 ```
-
-## License
-
-MIT License
-
-## Contributing
-
-Contributions are welcome! Please read our contributing guidelines before submitting pull requests.
